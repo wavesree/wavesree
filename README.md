@@ -1,6 +1,6 @@
 ## Hi, I'm Reema
 
-Cybersecurity Engineering student at Al Ain University, graduating in April 2027. I'm finishing a cybersecurity internship at CyberGate Defense, working across the SOC, the GRC risk team and VAPT. Open to full-time roles from January 2027.
+Cybersecurity Engineering student at Al Ain University, graduating in April 2027. I'm finishing a cybersecurity internship at CyberGate Defense, working across the SOC, the GRC risk team and VAPT. Open to full-time roles and available immediately.
 
 ### What I've built
 
