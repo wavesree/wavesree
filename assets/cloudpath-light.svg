@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="196" viewBox="0 0 1280 196" role="img" aria-labelledby="title desc">
+  <title id="title">A CloudPath example path</title>
+  <desc id="desc">Ordinary permissions chain from a developer identity to administrator access.</desc>
+  <rect width="1280" height="196" rx="22" fill="#f3f8f6" stroke="#d5e4df"/>
+  <text x="36" y="38" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="1.6" fill="#5b727a">SAMPLE ACCOUNT  ·  ONE PATH CLOUDPATH FINDS</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="36" y="62" width="250" height="96" rx="16" fill="#ffffff" stroke="#d5e4df"/>
+    <text x="56" y="100" font-size="16" font-weight="700" fill="#102027">intern-dev</text>
+    <text x="56" y="128" font-size="14" fill="#4d646c">iam:PassRole</text>
+    <rect x="366" y="62" width="250" height="96" rx="16" fill="#ffffff" stroke="#d5e4df"/>
+    <text x="386" y="100" font-size="16" font-weight="700" fill="#102027">New Lambda</text>
+    <text x="386" y="128" font-size="14" fill="#4d646c">runs as a stronger role</text>
+    <rect x="696" y="62" width="250" height="96" rx="16" fill="#ffffff" stroke="#d5e4df"/>
+    <text x="716" y="100" font-size="16" font-weight="700" fill="#102027">LambdaOpsRole</text>
+    <text x="716" y="128" font-size="14" fill="#4d646c">attaches admin to itself</text>
+    <rect x="1026" y="62" width="218" height="96" rx="16" fill="#fff8ea" stroke="#e2c27a"/>
+    <text x="1046" y="100" font-size="16" font-weight="700" fill="#7a5410">Administrator</text>
+    <text x="1046" y="128" font-size="14" fill="#7a5410">no software bug</text>
+  </g>
+  <g fill="none" stroke="#0f766e" stroke-width="2">
+    <path d="M296 110h58"/>
+    <path d="M626 110h58"/>
+    <path d="M956 110h58"/>
+  </g>
+  <g fill="#0f766e">
+    <path d="M350 110l-10 -6v12z"/>
+    <path d="M680 110l-10 -6v12z"/>
+    <path d="M1010 110l-10 -6v12z"/>
+  </g>
+</svg>
