@@ -96,10 +96,15 @@ def main() -> None:
         if link in readme:
             fail(f"README.md links to a private repository: {link}")
 
+    thumbnail = ROOT / "assets" / "portfolio-thumbnail.png"
+    if not thumbnail.is_file():
+        fail("assets/portfolio-thumbnail.png is missing")
+    if "portfolio-thumbnail.png" not in readme:
+        fail("README.md does not use the portfolio thumbnail")
+    print("OK    image  portfolio-thumbnail.png")
+
     images = sorted((ROOT / "assets").glob("*.svg"))
     expected = {
-        "banner-dark.svg",
-        "banner-light.svg",
         "cloudpath-dark.svg",
         "cloudpath-light.svg",
     }
