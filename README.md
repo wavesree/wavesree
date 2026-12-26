@@ -1,9 +1,7 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Reema A A Awad. SOC, GRC, VAPT, and incident response. Abu Dhabi. Available immediately." src="./assets/banner-dark.svg" width="100%">
-  </picture>
+  <a href="https://reema-awad.vercel.app">
+    <img alt="Reema A A Awad cybersecurity portfolio. SOC analyst, GRC and cyber risk, VAPT, and cloud security. Available now in Abu Dhabi." src="./assets/portfolio-thumbnail.png" width="100%">
+  </a>
 </p>
 
 <p align="center">
