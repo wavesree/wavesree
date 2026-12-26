@@ -18,7 +18,7 @@
   <a href="mailto:ask.reemaawad@gmail.com">Email</a>
 </p>
 
-Cybersecurity Engineering student at Al Ain University, expected May 2027. I finished an internship at CyberGate Defense across the SOC, the GRC risk team, and VAPT. Open to full-time SOC, GRC, VAPT, or cloud security roles in the UAE. Available immediately, based in Abu Dhabi.
+Cybersecurity engineer, final year, expected May 2027. Finished my internship at CyberGate Defense across the SOC, the GRC risk team, and VAPT. Open to full-time SOC, GRC, VAPT, or cloud security roles in the UAE. Available immediately, based in Abu Dhabi.
 
 | Result | Where |
 |---|---|
