@@ -21,7 +21,7 @@ REQUIRED_SNIPPETS = [
     "https://reeguard.vercel.app/",
     "https://flexipath.vercel.app",
     "https://reema-awad.vercel.app/assets/cv/Reema_A_A_Awad_CV.pdf",
-    "Training certificates only",
+    "training certificates only",
     "My role on the team was presentations",
 ]
 
