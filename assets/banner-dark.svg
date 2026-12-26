@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Reema A A Awad</title>
+  <desc id="desc">SOC, GRC, VAPT and cloud security. Abu Dhabi. Available immediately.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071018"/>
+      <stop offset="1" stop-color="#0c1c24"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#5eead4" stroke-opacity="0.16" stroke-width="1.2">
+    <circle cx="1080" cy="70" r="150"/>
+    <circle cx="1080" cy="70" r="108"/>
+    <circle cx="1080" cy="70" r="66"/>
+    <path d="M930 70h300M1080 -40v250"/>
+  </g>
+  <circle cx="1080" cy="70" r="5" fill="#5eead4"/>
+  <circle cx="1168" cy="118" r="3.5" fill="#f0c36a"/>
+  <circle cx="1008" cy="132" r="3" fill="#5eead4" fill-opacity="0.7"/>
+  <rect x="48" y="46" width="78" height="78" rx="20" fill="#10242c" stroke="#5eead4" stroke-opacity="0.55"/>
+  <text x="87" y="96" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#5eead4">RA</text>
+  <text x="148" y="78" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="3.2" fill="#9db4c0">GITHUB  ·  WAVESREE</text>
+  <text x="148" y="128" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#f4f7fb">Reema A A Awad</text>
+  <text x="48" y="196" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#d5e4ea">SOC analyst  ·  GRC and cyber risk  ·  VAPT  ·  Incident response</text>
+  <text x="48" y="236" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#9db4c0">Abu Dhabi, UAE   ·   Al Ain University   ·   Arabic, English, Turkish</text>
+  <rect x="48" y="268" width="248" height="42" rx="21" fill="#12352f"/>
+  <circle cx="72" cy="289" r="6" fill="#5eead4"/>
+  <text x="90" y="295" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#d9fff6">Available immediately</text>
+  <rect x="310" y="268" width="292" height="42" rx="21" fill="#1a2a22"/>
+  <text x="328" y="295" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#f0c36a">Open to full-time security roles</text>
+  <rect x="0" y="338" width="1280" height="3" fill="url(#line)"/>
+</svg>
