@@ -29,7 +29,7 @@ Cybersecurity engineer, final year, expected May 2027. Finished my internship at
 
 ### [Reeisawake](https://github.com/wavesree/reeisawake)
 
-Open-source keep-awake tool that guards AI agents. 19 command rules mapped to MITRE ATT&CK, phone approval, and 24 controls mapped to UAE IA, ISO 27001, ISO 42001, and NIST CSF.
+Open-source keep-awake tool that guards AI agents. 39 command rules mapped to MITRE ATT&CK, phone approval, and 24 controls mapped to UAE IA, ISO 27001, ISO 42001, and NIST CSF.
 
 [Website](https://wavesree.github.io/reeisawake/) · [Tour](https://youtu.be/5b6y3fpVqxk)
 
@@ -56,6 +56,12 @@ Private toolkit for checking my own projects: secrets, risky code, weak settings
 Drone control link that switches networks before the current link fails. Top 20 national finalist, ATRC 2026. My role on the team was presentations.
 
 [Video](https://youtu.be/5oj8w7xFeQA)
+
+### After Hours with Reema
+
+Author and host. My cyber and AI awareness project: a podcast with a full article for each episode. New episodes and articles, after hours💌
+
+[Spotify](https://open.spotify.com/show/6io6E14LrS0vepWH1yid8H) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/after-hours-with-reema/id6852655811) · [Substack](https://reemabuilds.substack.com/) · [LinkedIn](https://www.linkedin.com/company/afterhoursbyree/)
 
 ## Experience
 
